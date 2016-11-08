@@ -1,1 +1,1 @@
-Welcome to the bluewhale wiki!
+[Installation] (https://github.com/uplusware/bluewhale/wiki/Installation)
