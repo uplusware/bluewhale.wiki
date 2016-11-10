@@ -1,1 +1,1 @@
-![Bluewhale deployment](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale.svg)
+![Bluewhale deployment](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale.png)
