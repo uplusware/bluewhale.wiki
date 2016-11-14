@@ -9,5 +9,5 @@
 * Add backend:
  * eg.: `<backend ip="127.0.0.1" port="5080" ssl="false" protocol="HTTP" gate=":6080"/>`
 
-### Architecture
+## Architecture
 ![Bluewhale deployment](https://raw.githubusercontent.com/uplusware/bluewhale/master/deployment.png)
