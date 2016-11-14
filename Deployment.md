@@ -5,7 +5,7 @@
  * eg.: `<service ip="" port="6080" ssl="false" protocol="HTTP" />`
 
 ## Add backend
-* Open `/etc/bluewhale/backedns.xml`
+* Open `/etc/bluewhale/backends.xml`
 * Add backend:
  * eg.: `<backend ip="127.0.0.1" port="5080" ssl="false" protocol="HTTP" gate=":6080"/>`
 
