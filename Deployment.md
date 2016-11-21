@@ -12,4 +12,4 @@
 * Reload the configuration. `sudo /etc/init.d/bwgated reload`
 
 ## Architecture
-![Bluewhale deployment](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale_deployment.png)[Big Image](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale_deployment.png)
+![Bluewhale deployment](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale_deployment.png)[Big Picture](https://raw.githubusercontent.com/uplusware/bluewhale/master/bluewhale_deployment.png)
