@@ -8,7 +8,7 @@
 ## Add backend
 * Open `/etc/bluewhale/backends.xml`
 * Add backend:
- * eg.: `<backend ip="127.0.0.1" port="5080" ssl="false" protocol="HTTP" gate=":6080"/>`
+ * eg.: `<backend ip="127.0.0.1" port="5080" ssl="false" protocol="HTTP" gate=":6080" weight="1" />`
 * Reload the configuration. `sudo /etc/init.d/bwgated reload`
 
 ## Architecture
