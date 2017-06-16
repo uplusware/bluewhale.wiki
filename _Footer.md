@@ -1,1 +1,1 @@
-[​http://uplusware.org](http://uplusware.org)
+[Back](wiki)
