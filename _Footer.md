@@ -1,1 +1,1 @@
-[Back](wiki)
+[Back](https://github.com/uplusware/bluewhale/wiki)
