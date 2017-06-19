@@ -1,4 +1,3 @@
-
 ## Add service
 * Open `/etc/bluewhale/services.xml`
 * Add service:
