@@ -1,3 +1,3 @@
 ## Manual
 * [Installation](https://github.com/uplusware/bluewhale/wiki/Installation)
-* [Deployment](https://github.com/uplusware/bluewhale/wiki/Deployment)
+* [Deploy the services and backends](https://github.com/uplusware/bluewhale/wiki/Deploy-the-services-and-backends)
